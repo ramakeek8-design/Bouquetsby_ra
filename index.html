@@ -69,11 +69,11 @@ footer{text-align:center;padding:35px 20px;background:#6e3a51;color:#fff;font:13
       <div class="total" id="total">€15.40</div>
       <p class="hint" data-en="This is an estimate based on the sample options above. Delivery, if offered, is not included." data-de="Dies ist eine Schätzung anhand der Beispieloptionen. Ein möglicher Versand ist nicht enthalten.">This is an estimate based on the sample options above. Delivery, if offered, is not included.</p>
       <button class="btn" id="orderBtn" type="button" data-en="Prepare order on WhatsApp" data-de="Bestellung für WhatsApp vorbereiten">Prepare order on WhatsApp</button>
-      <p class="hint" data-en="+49 15563657217" data-de="+49 15563657217"></p>
+      <p class="hint" data-en="bouquetsby_ra702" data-de="bouquetsby_ra702"></p>
     </div>
   </div>
 </section>
-<section id="contact"><div class="section-head"><div class="eyebrow" data-en="Let's talk flowers" data-de="Lass uns über Blumen sprechen">Let's talk flowers</div><h2 data-en="Contact Bouquetsby_ra" data-de="Kontaktiere Bouquetsby_ra">Contact Bouquetsby_ra</h2><p data-en="Bouquetsby_ra." data-de="Bouquetsby_ra.">Bouquetsby_ra.</p><a class="btn light" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></div></section>
+<section id="contact"><div class="section-head"><div class="eyebrow" data-en="Let's talk flowers" data-de="Lass uns über Blumen sprechen">Let's talk flowers</div><h2 data-en="Contact Bouquetsby_ra" data-de="Kontaktiere Bouquetsby_ra">Contact Bouquetsby_ra</h2><p data-en="Bouquetsby_ra." data-de="Bouquetsby_ra.">Bouquetsby_ra.</p><a class="btn light" href="Bouquetsby_ra" target="_blank" rel="noopener">Instagram</a></div></section>
 </main>
 <footer><strong>Bouquetsby_ra</strong><p data-en="Handmade satin flower bouquets · Made with love" data-de="Handgemachte Satinblumen-Sträusse · Mit Liebe gemacht">Handmade satin flower bouquets · Made with love</p><small>© <span id="year"></span> Bouquetsby_ra</small></footer>
 <script>
@@ -95,8 +95,8 @@ function setLanguage(lang){
 $('langBtn').addEventListener('click',()=>setLanguage(language==='en'?'de':'en'));
 ['flower','qty','wrap','ribbon'].forEach(id=>$(id).addEventListener('input',update));
 $('orderBtn').addEventListener('click',()=>{
- const number='+49 15563657217'; 
- if(number="+49 15563657217'){alert(language==='de'?'Bitte trage zuerst deine WhatsApp-Nummer im Code ein.':'Please add your WhatsApp number in the code first.');return;}
+ const number='bouquetsby_ra702'; 
+ if(number="bouquetsby_ra702'){alert(language==='de'?'Bitte trage zuerst deine WhatsApp-Nummer im Code ein.':'Please add your WhatsApp number in the code first.');return;}
  const msg=`Bouquetsby_ra order: ${$('qty').value} flowers; type: ${$('flower').selectedOptions[0].textContent}; wrapping: ${$('wrap').selectedOptions[0].textContent}; ribbon: ${$('ribbon').value}; card: ${$('note').value}; estimate: ${$('total').textContent}`;
  window.open('https://wa.me/'+number+'?text='+encodeURIComponent(msg),'_blank');
 });
