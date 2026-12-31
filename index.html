@@ -69,7 +69,7 @@ footer{text-align:center;padding:35px 20px;background:#6e3a51;color:#fff;font:13
       <div class="total" id="total">€15.40</div>
       <p class="hint" data-en="This is an estimate based on the sample options above. Delivery, if offered, is not included." data-de="Dies ist eine Schätzung anhand der Beispieloptionen. Ein möglicher Versand ist nicht enthalten.">This is an estimate based on the sample options above. Delivery, if offered, is not included.</p>
       <button class="btn" id="orderBtn" type="button" data-en="Prepare order on WhatsApp" data-de="Bestellung für WhatsApp vorbereiten">Prepare order on WhatsApp</button>
-      <p class="hint" data-en="https://wa.me/4915563657217" data-de="https://wa.me/4915563657217"></p>
+      <p class="hint" data-en="https://wa.me/bouquetsby_ra702" data-de="https://wa.me/bouquetsby_ra702"></p>
     </div>
   </div>
 </section>
@@ -95,10 +95,10 @@ function setLanguage(lang){
 $('langBtn').addEventListener('click',()=>setLanguage(language==='en'?'de':'en'));
 ['flower','qty','wrap','ribbon'].forEach(id=>$(id).addEventListener('input',update));
 $('orderBtn').addEventListener('click',()=>{
- const number='bouquetsby_ra702'; 
- if(number="bouquetsby_ra702'){alert(language==='de'?'Bitte trage zuerst deine WhatsApp-Nummer im Code ein.':'Please add your WhatsApp number in the code first.');return;}
+ const number='https://wa.me/bouquetsby_ra702'; 
+ if(number="https://wa.me/bouquetsby_ra702'){alert(language==='de'?'Bitte trage zuerst deine WhatsApp-Nummer im Code ein.':'Please add your WhatsApp number in the code first.');return;}
  const msg=`Bouquetsby_ra order: ${$('qty').value} flowers; type: ${$('flower').selectedOptions[0].textContent}; wrapping: ${$('wrap').selectedOptions[0].textContent}; ribbon: ${$('ribbon').value}; card: ${$('note').value}; estimate: ${$('total').textContent}`;
- window.open('https://wa.me/'+number+'?text='+encodeURIComponent(msg),'_blank');
+ window.open('https://wa.me/'+4915563657217+'?text='+encodeURIComponent(msg),'_blank');
 });
 $('year').textContent=new Date().getFullYear();update();
 </script>
